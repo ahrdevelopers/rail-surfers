@@ -1,0 +1,17 @@
+{
+"companyName": "ShooterboyEntertainment",
+"productName": "Best Surfers Run",
+"dataUrl": "Rail Blazers Runner.data.unityweb",
+"wasmCodeUrl": "Rail Blazers Runner.wasm.code.unityweb",
+"wasmFrameworkUrl": "Rail Blazers Runner.wasm.framework.unityweb",
+"asmCodeUrl": "Rail Blazers Runner.asm.code.unityweb",
+"asmMemoryUrl": "Rail Blazers Runner.asm.memory.unityweb",
+"asmFrameworkUrl": "Rail Blazers Runner.asm.framework.unityweb",
+"TOTAL_MEMORY": 536870912,
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"backgroundUrl": "Rail Blazers Runner.jpg",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#FFFFFF",
+"cacheControl": {"dataUrl": "must-revalidate"}
+}
